@@ -1,8 +1,7 @@
-Welcome to the dulce-palette-API wiki!
+# Welcome to the dulce-palette-API wiki!
 
 The URl is https://dulce-palette-api.herokuapp.com/api/v1/
 
-Endpoints are as follows.
 
 # Signup
 ## POST
